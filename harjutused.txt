@@ -1,0 +1,10 @@
+Millist Exceli funktsiooni kasutatakse arvude liitmiseks?
+Vastus: SUM
+Mida teeb funktsioon AVERAGE?
+Vastus: Arvutab keskmise
+Millise käsuga saab Git CMD-s luua uue haru (branch)? 
+Vastus: git branch nimi
+Kuidas teha muudatustest commit Git CMD-s?
+Vastus: git commit -m "tekst"
+Kuidas liikuda Desktopi kausta Git CMD-s?
+Vastus: cd Desktop
